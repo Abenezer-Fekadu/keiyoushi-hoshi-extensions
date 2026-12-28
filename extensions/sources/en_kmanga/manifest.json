@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_kmanga",
+  "name": "K Manga",
+  "version": 106008,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.kmanga v1.6.8 (https://kmanga.kodansha.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "kmanga.kodansha.com"
+  ],
+  "minRequestIntervalMs": 500
+}

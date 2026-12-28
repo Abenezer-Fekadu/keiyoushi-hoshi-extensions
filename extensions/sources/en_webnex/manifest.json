@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_webnex",
+  "name": "Webnex",
+  "version": 106015,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.webnex v1.6.15 (https://webnex.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "webnex.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

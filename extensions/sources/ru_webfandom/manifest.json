@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_webfandom",
+  "name": "Web Fandom",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ru.webfandom v1.6.2 (https://webfandom.ru). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "webfandom.ru"
+  ],
+  "minRequestIntervalMs": 500
+}

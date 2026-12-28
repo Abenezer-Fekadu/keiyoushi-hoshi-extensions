@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_yibenmanhua",
+  "name": "YiBenManhua",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.yibenmanhua v1.6.0 (https://www.yibenmanhua.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "www.yibenmanhua.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

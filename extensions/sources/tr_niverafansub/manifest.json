@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_niverafansub",
+  "name": "Nivera Fansub",
+  "version": 106074,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.niverafansub v1.6.74 (https://niverafansub.dev). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "niverafansub.dev"
+  ],
+  "minRequestIntervalMs": 500
+}

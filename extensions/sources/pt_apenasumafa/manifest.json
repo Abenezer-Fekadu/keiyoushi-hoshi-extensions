@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_apenasumafa",
+  "name": "Apenas Uma Fã",
+  "version": 106023,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.apenasumafa v1.6.23 (https://apenasuma-fa.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "apenasuma-fa.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

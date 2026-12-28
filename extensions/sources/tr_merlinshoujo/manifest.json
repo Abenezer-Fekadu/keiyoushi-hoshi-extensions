@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_merlinshoujo",
+  "name": "Merlin Shoujo",
+  "version": 106032,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.merlinshoujo v1.6.32 (https://merlinshoujo.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "merlinshoujo.com"
+  ],
+  "minRequestIntervalMs": 500
+}

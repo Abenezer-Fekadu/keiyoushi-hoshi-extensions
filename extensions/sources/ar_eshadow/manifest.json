@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_eshadow",
+  "name": "EShadow",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.eshadow v1.6.3 (https://shadowss.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "E",
+  "hosts": [
+    "shadowss.net"
+  ],
+  "minRequestIntervalMs": 500
+}

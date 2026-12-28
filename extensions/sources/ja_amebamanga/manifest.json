@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_amebamanga",
+  "name": "Ameba Manga",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.amebamanga v1.6.3 (https://dokusho-ojikan.jp). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "dokusho-ojikan.jp"
+  ],
+  "minRequestIntervalMs": 500
+}

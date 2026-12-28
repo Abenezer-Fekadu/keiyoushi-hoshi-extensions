@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_luascans",
+  "name": "Lua Scans",
+  "version": 106056,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.luascans v1.6.56 (https://luacomic.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "luacomic.org"
+  ],
+  "minRequestIntervalMs": 500
+}

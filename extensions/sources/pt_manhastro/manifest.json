@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_manhastro",
+  "name": "Manhastro",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.manhastro v1.6.2 (https://manhastro.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "manhastro.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

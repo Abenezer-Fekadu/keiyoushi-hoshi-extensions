@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_nanomanga",
+  "name": "Nano-Manga",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.nanomanga v1.6.69 (https://nano-manga.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "nano-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

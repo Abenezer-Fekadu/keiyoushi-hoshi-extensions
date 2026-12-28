@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_comicsgate",
+  "name": "ComicsGate",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.comicsgate v1.6.1 (https://www.comicsgate.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "www.comicsgate.net"
+  ],
+  "minRequestIntervalMs": 500
+}

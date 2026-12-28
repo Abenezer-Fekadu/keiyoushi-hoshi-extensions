@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_mangashi",
+  "name": "Manga-shi",
+  "version": 106054,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ru.mangashi v1.6.54 (https://manga-shi.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "manga-shi.org"
+  ],
+  "minRequestIntervalMs": 500
+}

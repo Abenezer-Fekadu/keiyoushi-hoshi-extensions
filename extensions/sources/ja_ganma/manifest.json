@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_ganma",
+  "name": "GANMA!",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.ganma v1.6.2 (https://ganma.jp). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "ganma.jp"
+  ],
+  "minRequestIntervalMs": 500
+}

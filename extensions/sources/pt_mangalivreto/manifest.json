@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_mangalivreto",
+  "name": "Manga Livre.to",
+  "version": 106071,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.mangalivreto v1.6.71 (https://mangalivre.to). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangalivre.to"
+  ],
+  "minRequestIntervalMs": 500
+}

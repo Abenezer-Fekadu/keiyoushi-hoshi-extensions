@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_kiryuu",
+  "name": "Kiryuu",
+  "version": 106063,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.kiryuu v1.6.63 (https://v8.kiryuu.to). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "v8.kiryuu.to"
+  ],
+  "minRequestIntervalMs": 500
+}

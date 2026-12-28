@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_simplycosplay",
+  "name": "Simply Cosplay",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.simplycosplay v1.6.5 (https://www.simply-cosplay.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "www.simply-cosplay.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

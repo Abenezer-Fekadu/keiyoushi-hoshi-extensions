@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_jcomic",
+  "name": "JComic",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.jcomic v1.6.4 (https://jcomic.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "jcomic.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

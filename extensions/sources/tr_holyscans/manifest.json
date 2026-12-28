@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_holyscans",
+  "name": "Holy Scans",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.holyscans v1.6.2 (https://holyscans.com.tr). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "holyscans.com.tr"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

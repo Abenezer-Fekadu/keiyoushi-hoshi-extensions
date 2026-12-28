@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_doodmanga",
+  "name": "Doodmanga",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.doodmanga v1.6.69 (https://www.doodmanga.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "www.doodmanga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

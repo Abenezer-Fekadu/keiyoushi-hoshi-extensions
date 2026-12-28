@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_manakor",
+  "name": "Manakor",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.manakor v1.6.0 (https://012.manakor.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "012.manakor.com"
+  ],
+  "minRequestIntervalMs": 500
+}

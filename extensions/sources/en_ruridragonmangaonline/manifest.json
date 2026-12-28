@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_ruridragonmangaonline",
+  "name": "RuriDragon Manga Online",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.ruridragonmangaonline v1.6.3 (https://w2.ruridragon.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "w2.ruridragon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_roumanwu",
+  "name": "Roumanwu",
+  "version": 106026,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.roumanwu v1.6.26 (https://rouman5.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "rouman5.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

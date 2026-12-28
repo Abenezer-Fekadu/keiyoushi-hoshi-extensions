@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_animebbg",
+  "name": "AnimeBbg",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.animebbg v1.6.2 (https://animebbg.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animebbg.net"
+  ],
+  "minRequestIntervalMs": 500
+}

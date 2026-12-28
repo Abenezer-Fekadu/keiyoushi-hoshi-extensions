@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_elftoon",
+  "name": "Elf Toon",
+  "version": 106017,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.elftoon v1.6.17 (https://elftoon.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "E",
+  "hosts": [
+    "elftoon.net"
+  ],
+  "minRequestIntervalMs": 500
+}

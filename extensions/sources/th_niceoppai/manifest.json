@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_niceoppai",
+  "name": "Niceoppai",
+  "version": 106033,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.niceoppai v1.6.33 (https://www.niceoppai.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "www.niceoppai.net"
+  ],
+  "minRequestIntervalMs": 500
+}

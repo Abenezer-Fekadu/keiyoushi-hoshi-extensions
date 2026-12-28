@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_mugiwaranostreaming",
+  "name": "Mugiwara-no Streaming",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.mugiwaranostreaming v1.6.0 (https://www.mugiwara-no-streaming.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.mugiwara-no-streaming.com"
+  ],
+  "minRequestIntervalMs": 500
+}

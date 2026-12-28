@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_plumacomics",
+  "name": "Pluma Comics",
+  "version": 106053,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.plumacomics v1.6.53 (https://plumacomics.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "plumacomics.cloud"
+  ],
+  "minRequestIntervalMs": 500
+}

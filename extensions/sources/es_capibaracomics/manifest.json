@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_capibaracomics",
+  "name": "Capibara Comics (ComicFury)",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.capibaracomics v1.6.0 (https://capibaracomics.thecomicseries.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "capibaracomics.thecomicseries.com"
+  ],
+  "minRequestIntervalMs": 500
+}

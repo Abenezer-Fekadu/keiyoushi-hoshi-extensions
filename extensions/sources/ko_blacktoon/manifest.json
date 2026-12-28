@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_blacktoon",
+  "name": "BlackToon",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.blacktoon v1.6.4 (https://001.blacktoon573.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "001.blacktoon573.com"
+  ],
+  "minRequestIntervalMs": 500
+}

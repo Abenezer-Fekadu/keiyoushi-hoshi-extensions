@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_flashmanga",
+  "name": "Flash-Manga",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.flashmanga v1.6.4 (https://www.flash-manga.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "www.flash-manga.net"
+  ],
+  "minRequestIntervalMs": 500
+}

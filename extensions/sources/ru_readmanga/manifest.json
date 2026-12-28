@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_readmanga",
+  "name": "ReadManga",
+  "version": 106098,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ru.readmanga v1.6.98 (https://a.zazaza.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "a.zazaza.me"
+  ],
+  "minRequestIntervalMs": 500
+}

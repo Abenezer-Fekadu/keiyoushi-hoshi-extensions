@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_cubari",
+  "name": "Cubari",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.cubari v1.6.5 (https://cubari.moe). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "cubari.moe"
+  ],
+  "minRequestIntervalMs": 500
+}

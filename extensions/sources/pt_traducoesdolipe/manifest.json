@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_traducoesdolipe",
+  "name": "Traduções do Lipe",
+  "version": 106023,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.traducoesdolipe v1.6.23 (https://traducoesdolipe.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "traducoesdolipe.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

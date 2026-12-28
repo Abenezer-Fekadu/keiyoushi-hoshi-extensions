@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_opiatoon",
+  "name": "Opiatoon",
+  "version": 106074,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.opiatoon v1.6.74 (https://opiatoon.shop). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "O",
+  "hosts": [
+    "opiatoon.shop"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

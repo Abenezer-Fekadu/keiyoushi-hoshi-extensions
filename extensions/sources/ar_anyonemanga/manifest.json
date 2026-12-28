@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_anyonemanga",
+  "name": "Anyone Manga",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.anyonemanga v1.6.70 (https://anyonemanga.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "anyonemanga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

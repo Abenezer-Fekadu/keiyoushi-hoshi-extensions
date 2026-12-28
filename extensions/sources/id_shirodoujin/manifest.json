@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_shirodoujin",
+  "name": "Shiro Doujin",
+  "version": 106009,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.shirodoujin v1.6.9 (https://shirodoujin.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "shirodoujin.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_niadd",
+  "name": "Niadd",
+  "version": 106008,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "pt-br",
+    "en",
+    "es",
+    "it",
+    "ru",
+    "de",
+    "fr"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.niadd v1.6.8 (https://br.niadd.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "br.niadd.com",
+    "www.niadd.com",
+    "es.niadd.com",
+    "it.niadd.com",
+    "ru.niadd.com",
+    "de.niadd.com",
+    "fr.niadd.com"
+  ],
+  "minRequestIntervalMs": 500
+}

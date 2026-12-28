@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_lunascans",
+  "name": "Luna Scans",
+  "version": 106074,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.lunascans v1.6.74 (https://tuhafscans.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "tuhafscans.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

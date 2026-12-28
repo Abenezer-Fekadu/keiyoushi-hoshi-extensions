@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_tvymanga",
+  "name": "Tv y Manga",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.tvymanga v1.6.0 (https://tvymanga3.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "tvymanga3.com"
+  ],
+  "minRequestIntervalMs": 500
+}

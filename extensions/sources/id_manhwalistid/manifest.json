@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_manhwalistid",
+  "name": "Manhwa List",
+  "version": 106011,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.manhwalistid v1.6.11 (https://m1.manhwalist.my.id). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "m1.manhwalist.my.id"
+  ],
+  "minRequestIntervalMs": 500
+}

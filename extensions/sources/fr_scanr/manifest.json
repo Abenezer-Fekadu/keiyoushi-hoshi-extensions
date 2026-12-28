@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_scanr",
+  "name": "ScanR",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.scanr v1.6.3 (https://teamscanr.fr). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "teamscanr.fr"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_hotleak",
+  "name": "Hotleak",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.hotleak v1.6.1 (https://hotleak.vip). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hotleak.vip"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

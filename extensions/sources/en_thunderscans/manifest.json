@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_thunderscans",
+  "name": "Thunder Scans",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.thunderscans v1.6.4 (https://en-thunderscans.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "en-thunderscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

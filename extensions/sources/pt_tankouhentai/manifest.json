@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_tankouhentai",
+  "name": "Tankou Hentai",
+  "version": 106071,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.tankouhentai v1.6.71 (https://tankouhentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "tankouhentai.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

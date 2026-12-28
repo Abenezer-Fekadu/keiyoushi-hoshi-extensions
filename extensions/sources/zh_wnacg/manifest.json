@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_wnacg",
+  "name": "WNACG",
+  "version": 106009,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.wnacg v1.6.9 (https://www.cloudwn.shop). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "www.cloudwn.shop",
+    "www.wnmanga.shop",
+    "www.wnacg.buzz",
+    "www.wnacg.site",
+    "www.wn01.cfd",
+    "www.wnacg.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

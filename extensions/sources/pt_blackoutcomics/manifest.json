@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_blackoutcomics",
+  "name": "Blackout Comics",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.blackoutcomics v1.6.2 (https://blackoutcomics.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "blackoutcomics.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

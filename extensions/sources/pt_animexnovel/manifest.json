@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_animexnovel",
+  "name": "AnimeXNovel",
+  "version": 106020,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.animexnovel v1.6.20 (https://www.animexnovel.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "www.animexnovel.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_cerberusseries",
+  "name": "Cerberus Series",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.cerberusseries v1.6.4 (https://legionscans.com/wp). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "legionscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

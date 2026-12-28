@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_rawkumame",
+  "name": "MangaMachina",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "es"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.rawkumame v1.6.5 (https://mangamachina.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangamachina.com"
+  ],
+  "minRequestIntervalMs": 500
+}

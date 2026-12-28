@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_ritto",
+  "name": "Ritto",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.ritto v1.6.4 (https://ritto.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "ritto.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

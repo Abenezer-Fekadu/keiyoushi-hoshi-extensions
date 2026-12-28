@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_truyentranhdammy",
+  "name": "Truyen tranh dam my",
+  "version": 106073,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.truyentranhdammy v1.6.73 (https://truyentranhdammy.site). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "truyentranhdammy.site"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

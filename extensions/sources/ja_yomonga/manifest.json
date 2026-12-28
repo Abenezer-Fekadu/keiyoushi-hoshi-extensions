@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_yomonga",
+  "name": "Yomonga",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.yomonga v1.6.2 (https://www.yomonga.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "www.yomonga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

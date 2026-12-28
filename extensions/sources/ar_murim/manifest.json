@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_murim",
+  "name": "Murim",
+  "version": 106024,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.murim v1.6.24 (https://murim-manga.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "murim-manga.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

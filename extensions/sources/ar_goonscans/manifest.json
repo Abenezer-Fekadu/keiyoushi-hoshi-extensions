@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_goonscans",
+  "name": "Goon Scans",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.goonscans v1.6.5 (https://goonscans.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "goonscans.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_arabtaku",
+  "name": "Arabtaku",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.arabtaku v1.6.3 (https://arabtaku.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "arabtaku.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

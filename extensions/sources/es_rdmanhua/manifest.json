@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_rdmanhua",
+  "name": "RDManhua",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.rdmanhua v1.6.0 (https://rdmanhua.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "rdmanhua.com"
+  ],
+  "minRequestIntervalMs": 500
+}

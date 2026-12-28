@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_tuttoanimemanga",
+  "name": "TuttoAnimeManga",
+  "version": 106012,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.it.tuttoanimemanga v1.6.12 (https://tuttoanimemanga.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "tuttoanimemanga.net"
+  ],
+  "minRequestIntervalMs": 500
+}

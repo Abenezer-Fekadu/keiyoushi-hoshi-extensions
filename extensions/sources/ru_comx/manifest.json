@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_comx",
+  "name": "Com-X",
+  "version": 106046,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ru.comx v1.6.46 (https://ru.com-x.life). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "ru.com-x.life",
+    "com-x.life"
+  ],
+  "minRequestIntervalMs": 500
+}

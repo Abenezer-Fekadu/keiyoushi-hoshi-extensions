@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_nyanukafe",
+  "name": "Nyanu Kafe",
+  "version": 106034,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.nyanukafe v1.6.34 (https://nyanukafe.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "nyanukafe.com"
+  ],
+  "minRequestIntervalMs": 500
+}

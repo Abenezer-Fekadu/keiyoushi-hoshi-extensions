@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_mangachan",
+  "name": "MangaChan",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ru.mangachan v1.6.3 (https://im.manga-chan.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "im.manga-chan.me"
+  ],
+  "minRequestIntervalMs": 500
+}

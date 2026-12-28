@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_slowmanga",
+  "name": "Slow Manga",
+  "version": 106006,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.slowmanga v1.6.6 (https://www.slowmanga.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "www.slowmanga.net"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_softkomik",
+  "name": "Softkomik",
+  "version": 106008,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.softkomik v1.6.8 (https://softkomik.app). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "softkomik.app",
+    "v2.softkomik.online"
+  ],
+  "minRequestIntervalMs": 500
+}

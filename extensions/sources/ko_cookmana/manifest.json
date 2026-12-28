@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_cookmana",
+  "name": "Cookmana",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.cookmana v1.6.0 (https://cookmana12.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "cookmana12.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

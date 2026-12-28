@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_catharsisworld",
+  "name": "Catharsis World",
+  "version": 106017,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.catharsisworld v1.6.17 (https://newcatharsis.dig-it.info). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "newcatharsis.dig-it.info"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_yaoime",
+  "name": "Yaoi.me",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "ja",
+    "zh",
+    "vi",
+    "id",
+    "es",
+    "ko",
+    "pl",
+    "tr",
+    "fr",
+    "it",
+    "ru",
+    "pt",
+    "hu",
+    "uk",
+    "cs",
+    "th",
+    "ar",
+    "es-419",
+    "mn",
+    "de",
+    "fa",
+    "pt-br"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.yaoime v1.6.5 (https://yaoi.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "yaoi.me"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

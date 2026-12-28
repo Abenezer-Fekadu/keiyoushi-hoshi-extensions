@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_horahentai",
+  "name": "Hora Hentai",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.horahentai v1.6.3 (https://horahentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "horahentai.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

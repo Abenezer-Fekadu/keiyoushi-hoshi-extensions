@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_ghosthentai",
+  "name": "GhosToon",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.ghosthentai v1.6.70 (https://ghostoon.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "ghostoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

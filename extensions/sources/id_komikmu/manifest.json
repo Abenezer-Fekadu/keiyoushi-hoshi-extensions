@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_komikmu",
+  "name": "Komikmu",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.komikmu v1.6.3 (https://komikmu.top). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "komikmu.top"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

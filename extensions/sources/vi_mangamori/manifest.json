@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_mangamori",
+  "name": "MangaMori",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.mangamori v1.6.5 (https://mangamori.dev). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangamori.dev"
+  ],
+  "minRequestIntervalMs": 500
+}

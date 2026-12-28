@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_ntrmanga",
+  "name": "NTR-Manga",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.ntrmanga v1.6.4 (https://www.ntr-manga.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "www.ntr-manga.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

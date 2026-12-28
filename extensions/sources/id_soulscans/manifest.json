@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_soulscans",
+  "name": "Soul Scans",
+  "version": 106012,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.soulscans v1.6.12 (https://s2.soulscans.fit). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "s2.soulscans.fit"
+  ],
+  "minRequestIntervalMs": 500
+}

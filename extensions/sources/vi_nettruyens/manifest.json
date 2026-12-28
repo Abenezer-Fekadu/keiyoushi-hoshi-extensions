@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_nettruyens",
+  "name": "NetTruyenS (unoriginal)",
+  "version": 106014,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.nettruyens v1.6.14 (https://nettruyen17s.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "nettruyen17s.com"
+  ],
+  "minRequestIntervalMs": 500
+}

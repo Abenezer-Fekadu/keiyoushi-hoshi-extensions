@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_doctruyen3q",
+  "name": "DocTruyen3Q",
+  "version": 106047,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.doctruyen3q v1.6.47 (https://doctruyen3qhub.co). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "doctruyen3qhub.co"
+  ],
+  "minRequestIntervalMs": 500
+}

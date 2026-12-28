@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_leagueoflegends",
+  "name": "League of Legends",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "el",
+    "ro",
+    "hu",
+    "cs",
+    "es-419",
+    "pt-br",
+    "ja",
+    "ru",
+    "tr",
+    "ko"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.leagueoflegends v1.6.1 (https://universe.leagueoflegends.com/en_us/comic/). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "universe.leagueoflegends.com"
+  ],
+  "minRequestIntervalMs": 500
+}

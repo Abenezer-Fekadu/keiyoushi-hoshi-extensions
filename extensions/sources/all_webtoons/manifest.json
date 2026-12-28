@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_webtoons",
+  "name": "Webtoons.com",
+  "version": 106009,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "id",
+    "th",
+    "es",
+    "fr",
+    "zh-hant",
+    "de"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.webtoons v1.6.9 (https://www.webtoons.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "www.webtoons.com"
+  ],
+  "minRequestIntervalMs": 500
+}

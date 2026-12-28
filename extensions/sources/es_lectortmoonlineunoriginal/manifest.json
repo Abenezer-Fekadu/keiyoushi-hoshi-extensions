@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_lectortmoonlineunoriginal",
+  "name": "LectorTmo.online (unoriginal)",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.lectortmoonlineunoriginal v1.6.2 (https://lectortmo.online). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "lectortmo.online"
+  ],
+  "minRequestIntervalMs": 500
+}

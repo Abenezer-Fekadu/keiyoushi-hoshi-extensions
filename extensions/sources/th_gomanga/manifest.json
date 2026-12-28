@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_gomanga",
+  "name": "Go Manga",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.gomanga v1.6.5 (https://www.go-mangax.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "www.go-mangax.com"
+  ],
+  "minRequestIntervalMs": 500
+}

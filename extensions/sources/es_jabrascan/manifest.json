@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_jabrascan",
+  "name": "JabraScan",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.jabrascan v1.6.3 (https://jabrascan.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "jabrascan.net"
+  ],
+  "minRequestIntervalMs": 500
+}

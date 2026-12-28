@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_gakamangas",
+  "name": "GakaMangas",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.gakamangas v1.6.69 (https://gakamangas.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "gakamangas.com"
+  ],
+  "minRequestIntervalMs": 500
+}

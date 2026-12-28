@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ca_fansubscat",
+  "name": "Fansubs.cat",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ca",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ca.fansubscat v1.6.2 (https://manga.fansubs.cat). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "manga.fansubs.cat"
+  ],
+  "minRequestIntervalMs": 500
+}

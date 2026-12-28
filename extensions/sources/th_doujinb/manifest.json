@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_doujinb",
+  "name": "DoujinB",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.doujinb v1.6.0 (https://doujinb.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "doujinb.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

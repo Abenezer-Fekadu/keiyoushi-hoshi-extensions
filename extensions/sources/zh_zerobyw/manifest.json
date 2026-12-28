@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_zerobyw",
+  "name": "Zerobyw",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.zerobyw v1.6.2 (http://www.zerobyw33.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Z",
+  "hosts": [
+    "www.zerobyw33.com"
+  ],
+  "minRequestIntervalMs": 500
+}

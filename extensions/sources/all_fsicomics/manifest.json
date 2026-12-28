@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_fsicomics",
+  "name": "FSI Comics",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "es",
+    "de",
+    "fr",
+    "it",
+    "pt-br"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.fsicomics v1.6.4 (https://fsicomics.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "fsicomics.com",
+    "es.fsicomics.com",
+    "de.fsicomics.com",
+    "fr.fsicomics.com",
+    "it.fsicomics.com",
+    "pt.fsicomics.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

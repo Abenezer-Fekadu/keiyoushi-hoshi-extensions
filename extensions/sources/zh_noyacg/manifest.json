@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_noyacg",
+  "name": "NoyAcg",
+  "version": 106009,
+  "apiVersion": 1,
+  "language": "zh-hant",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.noyacg v1.6.9 (https://api.noyteam.online). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "api.noyteam.online",
+    "api.noymanga.com",
+    "api.noy.asia"
+  ],
+  "minRequestIntervalMs": 500
+}

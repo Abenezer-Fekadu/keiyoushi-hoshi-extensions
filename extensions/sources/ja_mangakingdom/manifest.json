@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_mangakingdom",
+  "name": "Manga Kingdom",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.mangakingdom v1.6.3 (https://comic.k-manga.jp). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "comic.k-manga.jp"
+  ],
+  "minRequestIntervalMs": 500
+}

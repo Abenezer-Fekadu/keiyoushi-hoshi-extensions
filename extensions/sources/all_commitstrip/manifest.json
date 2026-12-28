@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_commitstrip",
+  "name": "Commit Strip",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.commitstrip v1.6.1 (https://www.commitstrip.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "www.commitstrip.com"
+  ],
+  "minRequestIntervalMs": 500
+}

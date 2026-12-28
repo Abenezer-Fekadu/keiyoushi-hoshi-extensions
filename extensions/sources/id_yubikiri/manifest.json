@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_yubikiri",
+  "name": "Kaguya",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.yubikiri v1.6.69 (https://01.kaguya.re). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "01.kaguya.re"
+  ],
+  "minRequestIntervalMs": 500
+}

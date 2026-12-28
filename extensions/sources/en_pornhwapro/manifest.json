@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_pornhwapro",
+  "name": "Pornhwa.pro",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.pornhwapro v1.6.1 (https://pornhwa.pro). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "pornhwa.pro"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_pandatoons",
+  "name": "PandaToons",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.pandatoons v1.6.2 (https://pandatoons.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "pandatoons.com"
+  ],
+  "minRequestIntervalMs": 500
+}

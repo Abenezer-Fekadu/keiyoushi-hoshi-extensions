@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_shonensemanal",
+  "name": "Shonen Semanal",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.shonensemanal v1.6.2 (https://mangas.shonensemanal.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "mangas.shonensemanal.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

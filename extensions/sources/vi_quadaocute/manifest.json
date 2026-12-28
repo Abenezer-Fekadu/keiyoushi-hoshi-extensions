@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_quadaocute",
+  "name": "QuaDaoCute",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.quadaocute v1.6.70 (https://qadcuteo.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Q",
+  "hosts": [
+    "qadcuteo.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

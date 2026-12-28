@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_otascans",
+  "name": "Ota Scans",
+  "version": 106074,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.otascans v1.6.74 (https://yurilab.top). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "O",
+  "hosts": [
+    "yurilab.top"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_minotruyen",
+  "name": "MinoTruyen",
+  "version": 106010,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.minotruyen v1.6.10 (https://minotruyenv5.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "minotruyenv5.xyz"
+  ],
+  "minRequestIntervalMs": 500
+}

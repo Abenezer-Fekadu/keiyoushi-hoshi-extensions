@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "he_mangashelf",
+  "name": "MangaShelf",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "he",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.he.mangashelf v1.6.69 (https://mangashelf.co.il). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangashelf.co.il"
+  ],
+  "minRequestIntervalMs": 500
+}

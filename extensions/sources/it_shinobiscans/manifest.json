@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_shinobiscans",
+  "name": "Shinobi Scans",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.it.shinobiscans v1.6.69 (https://shinobiscans.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "shinobiscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

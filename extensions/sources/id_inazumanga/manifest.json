@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_inazumanga",
+  "name": "ReYume",
+  "version": 106052,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.inazumanga v1.6.52 (https://www.re-yume.my.id). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "www.re-yume.my.id"
+  ],
+  "minRequestIntervalMs": 500
+}

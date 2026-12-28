@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_houseofotakus",
+  "name": "House Of Otakus",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.houseofotakus v1.6.69 (https://houseofotakusv2.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "houseofotakusv2.xyz"
+  ],
+  "minRequestIntervalMs": 500
+}

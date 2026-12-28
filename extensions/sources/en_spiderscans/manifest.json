@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_spiderscans",
+  "name": "Spider Scans",
+  "version": 106047,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.spiderscans v1.6.47 (https://spiderscans.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "spiderscans.xyz"
+  ],
+  "minRequestIntervalMs": 500
+}

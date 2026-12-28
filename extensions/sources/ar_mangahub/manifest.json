@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_mangahub",
+  "name": "MangaHub",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.mangahub v1.6.69 (https://mangaxhentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangaxhentai.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

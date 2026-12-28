@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_kaobeimanhua",
+  "name": "Copy Manga",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.kaobeimanhua v1.6.3 (https://www.mangacopy.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "www.mangacopy.com",
+    "www.copy4000.com",
+    "www.copy5000.com",
+    "www.copy20.com",
+    "www.copymanga.fun"
+  ],
+  "minRequestIntervalMs": 500
+}

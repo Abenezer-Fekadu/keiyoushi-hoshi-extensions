@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_thewanderinginn",
+  "name": "The Wandering Inn",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.thewanderinginn v1.6.0 (https://webcomic.wanderinginn.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "webcomic.wanderinginn.com"
+  ],
+  "minRequestIntervalMs": 500
+}

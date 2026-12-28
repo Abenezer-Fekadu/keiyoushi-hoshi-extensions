@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_mangameets",
+  "name": "MangaMeets",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.mangameets v1.6.2 (https://manga-meets.jp). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "manga-meets.jp"
+  ],
+  "minRequestIntervalMs": 500
+}

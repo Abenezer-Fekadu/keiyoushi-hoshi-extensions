@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_one668manga",
+  "name": "1668Manga",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.one668manga v1.6.3 (https://1668manga.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "1",
+  "hosts": [
+    "1668manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

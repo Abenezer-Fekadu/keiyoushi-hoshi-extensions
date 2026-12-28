@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_honeytoon",
+  "name": "Honeytoon",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "pt-br"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.honeytoon v1.6.3 (https://honeytoon.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "honeytoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

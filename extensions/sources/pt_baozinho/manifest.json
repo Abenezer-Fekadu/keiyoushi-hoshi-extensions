@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_baozinho",
+  "name": "Baozinho",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.baozinho v1.6.3 (https://baozinho.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "baozinho.com"
+  ],
+  "minRequestIntervalMs": 500
+}

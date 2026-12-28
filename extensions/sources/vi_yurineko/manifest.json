@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_yurineko",
+  "name": "YuriNeko",
+  "version": 106011,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.yurineko v1.6.11 (https://yurinekoz.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "yurinekoz.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_scanmanga",
+  "name": "Scan-Manga",
+  "version": 106006,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.scanmanga v1.6.6 (https://m.scan-manga.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "m.scan-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

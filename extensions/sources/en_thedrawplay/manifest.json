@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_thedrawplay",
+  "name": "The Draw Play",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.thedrawplay v1.6.0 (https://www.thedrawplay.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "www.thedrawplay.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_readjujutsukaisenmangaonline",
+  "name": "Read Jujutsu Kaisen Manga Online",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.readjujutsukaisenmangaonline v1.6.3 (https://ww7.readjujutsukaisen.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "ww7.readjujutsukaisen.com"
+  ],
+  "minRequestIntervalMs": 500
+}

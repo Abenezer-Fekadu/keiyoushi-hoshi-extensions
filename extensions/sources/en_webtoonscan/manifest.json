@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_webtoonscan",
+  "name": "WebtoonScan",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.webtoonscan v1.6.70 (https://webtoonscan.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "webtoonscan.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

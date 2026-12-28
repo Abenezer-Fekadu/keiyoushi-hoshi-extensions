@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwa68",
+  "name": "Manhwa68",
+  "version": 106072,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.manhwa68 v1.6.72 (https://manhwa68.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "manhwa68.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_hotcomics",
+  "name": "HotComics",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.hotcomics v1.6.5 (https://hotcomics.io). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hotcomics.io"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

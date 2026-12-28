@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_montetai",
+  "name": "Monte Tai",
+  "version": 106072,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.montetai v1.6.72 (https://montetaiscanlator.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "montetaiscanlator.xyz"
+  ],
+  "minRequestIntervalMs": 500
+}

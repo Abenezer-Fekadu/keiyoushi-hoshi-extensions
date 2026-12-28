@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_apcomics",
+  "name": "AP Comics",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.apcomics v1.6.69 (https://apcomics.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "apcomics.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

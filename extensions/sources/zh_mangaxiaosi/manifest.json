@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_mangaxiaosi",
+  "name": "Manga Xiao Si",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.mangaxiaosi v1.6.4 (https://www.jjmhw2.top). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.jjmhw2.top",
+    "www.jjmh.top",
+    "mxs13.cc"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

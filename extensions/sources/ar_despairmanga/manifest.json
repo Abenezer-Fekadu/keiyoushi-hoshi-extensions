@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_despairmanga",
+  "name": "Despair Manga",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.despairmanga v1.6.4 (https://despair-world.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "despair-world.com"
+  ],
+  "minRequestIntervalMs": 500
+}

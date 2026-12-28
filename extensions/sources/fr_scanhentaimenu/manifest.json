@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_scanhentaimenu",
+  "name": "X-Manga",
+  "version": 106061,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.scanhentaimenu v1.6.61 (https://x-manga.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "X",
+  "hosts": [
+    "x-manga.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

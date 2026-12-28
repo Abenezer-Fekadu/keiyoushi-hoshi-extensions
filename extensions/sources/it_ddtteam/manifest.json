@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_ddtteam",
+  "name": "DDT Team",
+  "version": 106008,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.it.ddtteam v1.6.8 (https://ddt.hastateam.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "ddt.hastateam.com"
+  ],
+  "minRequestIntervalMs": 500
+}

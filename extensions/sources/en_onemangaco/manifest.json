@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_onemangaco",
+  "name": "1Manga.co",
+  "version": 106042,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.onemangaco v1.6.42 (https://1manga.co). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "1",
+  "hosts": [
+    "1manga.co"
+  ],
+  "minRequestIntervalMs": 500
+}

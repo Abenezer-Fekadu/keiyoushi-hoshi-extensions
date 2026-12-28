@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_snscoeur",
+  "name": "SNSCOEUR",
+  "version": 106022,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.snscoeur v1.6.22 (https://snscoeurturkey.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "snscoeurturkey.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

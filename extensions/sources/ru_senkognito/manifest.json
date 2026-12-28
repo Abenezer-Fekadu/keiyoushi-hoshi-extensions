@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_senkognito",
+  "name": "Senkognito",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ru.senkognito v1.6.3 (https://senkuro.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "senkuro.me",
+    "senkognito.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

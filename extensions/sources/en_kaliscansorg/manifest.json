@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_kaliscansorg",
+  "name": "KaliScans.org (unoriginal)",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.kaliscansorg v1.6.2 (https://kaliscans.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "kaliscans.org"
+  ],
+  "minRequestIntervalMs": 500
+}

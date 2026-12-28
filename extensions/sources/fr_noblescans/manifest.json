@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_noblescans",
+  "name": "Noble Scans",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.noblescans v1.6.2 (https://noble-scans.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "noble-scans.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

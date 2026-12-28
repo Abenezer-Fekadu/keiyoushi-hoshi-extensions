@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_brscans",
+  "name": "BRScans",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.brscans v1.6.3 (https://brscans.vercel.app). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "brscans.vercel.app"
+  ],
+  "minRequestIntervalMs": 500
+}

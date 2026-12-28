@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_hentaibox",
+  "name": "HentaiBox",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.hentaibox v1.6.2 (https://hentaibox.top). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaibox.top"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

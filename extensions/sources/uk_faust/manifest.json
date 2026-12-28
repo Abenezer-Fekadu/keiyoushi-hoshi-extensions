@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "uk_faust",
+  "name": "Faust",
+  "version": 106008,
+  "apiVersion": 1,
+  "language": "uk",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.uk.faust v1.6.8 (https://faust-web.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "faust-web.com"
+  ],
+  "minRequestIntervalMs": 500
+}

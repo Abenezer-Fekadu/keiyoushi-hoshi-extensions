@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "uk_zenko",
+  "name": "Zenko",
+  "version": 106011,
+  "apiVersion": 1,
+  "language": "uk",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.uk.zenko v1.6.11 (https://zenko.online). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Z",
+  "hosts": [
+    "zenko.online"
+  ],
+  "minRequestIntervalMs": 500
+}

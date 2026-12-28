@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_lezhin",
+  "name": "Lezhin",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "es",
+    "fr",
+    "de",
+    "th"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.lezhin v1.6.1 (https://www.lezhin.es). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "www.lezhin.es",
+    "www.lezhinfr.com",
+    "www.lezhinde.com",
+    "www.lezhinth.com"
+  ],
+  "minRequestIntervalMs": 500
+}

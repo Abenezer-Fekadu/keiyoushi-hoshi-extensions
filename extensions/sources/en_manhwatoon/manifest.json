@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwatoon",
+  "name": "Manhwa Toon",
+  "version": 106072,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.manhwatoon v1.6.72 (https://www.manhwatoon.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.manhwatoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_sayhentai",
+  "name": "SayHentai",
+  "version": 106026,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.sayhentai v1.6.26 (https://sayhentai.cx). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "sayhentai.cx"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

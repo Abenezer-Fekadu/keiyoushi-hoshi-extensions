@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_hentaikai",
+  "name": "Hentai Kai",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "pt",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.hentaikai v1.6.1 (https://hentaikai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaikai.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_comicfury",
+  "name": "Comic Fury",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all",
+    "en",
+    "es",
+    "pt-br",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "ja",
+    "zh",
+    "ru",
+    "fi"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.comicfury v1.6.1 (https://comicfury.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "comicfury.com"
+  ],
+  "minRequestIntervalMs": 500
+}

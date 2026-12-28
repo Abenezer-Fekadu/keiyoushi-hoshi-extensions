@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_orionscans",
+  "name": "Orion Scans",
+  "version": 106033,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.orionscans v1.6.33 (https://orion-scans.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "O",
+  "hosts": [
+    "orion-scans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

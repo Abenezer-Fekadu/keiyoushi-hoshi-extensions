@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_mangatoon",
+  "name": "MangaToon (Limited)",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "zh",
+    "en",
+    "id",
+    "vi",
+    "es",
+    "th",
+    "fr",
+    "pt-br",
+    "de",
+    "it",
+    "ar"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangatoon v1.6.5 (https://mangatoon.mobi). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangatoon.mobi",
+    "fr.mangatoon.mobi",
+    "de.mangatoon.mobi",
+    "it.mangatoon.mobi",
+    "ar.mangatoon.mobi"
+  ],
+  "minRequestIntervalMs": 500
+}

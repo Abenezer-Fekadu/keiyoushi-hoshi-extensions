@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_webcomics",
+  "name": "Webcomics",
+  "version": 106014,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "fr",
+    "pt",
+    "es",
+    "id"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.webcomics v1.6.14 (https://webcomicsapp.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "webcomicsapp.com"
+  ],
+  "minRequestIntervalMs": 500
+}

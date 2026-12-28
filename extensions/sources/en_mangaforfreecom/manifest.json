@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangaforfreecom",
+  "name": "Mangaforfree.com",
+  "version": 106072,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangaforfreecom v1.6.72 (https://mangaforfree.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangaforfree.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

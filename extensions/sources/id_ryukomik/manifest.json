@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_ryukomik",
+  "name": "Ryukomik",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.ryukomik v1.6.4 (https://ryukomik.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "ryukomik.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

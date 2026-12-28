@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_nhentaiwebsite",
+  "name": "NHentai.website",
+  "version": 106013,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "ja",
+    "zh"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.nhentaiwebsite v1.6.13 (https://nhentai.website). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "nhentai.website",
+    "nhentai.jp.net",
+    "hitomi.uk",
+    "9hentai.uk",
+    "9hentai.us"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

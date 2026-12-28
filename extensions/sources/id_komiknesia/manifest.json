@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_komiknesia",
+  "name": "KomikNesia",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.komiknesia v1.6.7 (https://v2.komiknesiaku.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "v2.komiknesiaku.com"
+  ],
+  "minRequestIntervalMs": 500
+}

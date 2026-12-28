@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_mangaplexe",
+  "name": "Mangaplexe",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.mangaplexe v1.6.2 (https://www.mangaplexe.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.mangaplexe.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

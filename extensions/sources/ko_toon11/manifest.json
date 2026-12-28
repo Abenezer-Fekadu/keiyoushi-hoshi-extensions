@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_toon11",
+  "name": "11toon",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.toon11 v1.6.2 (https://www.11toon.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "1",
+  "hosts": [
+    "www.11toon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

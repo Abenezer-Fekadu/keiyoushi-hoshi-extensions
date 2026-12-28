@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_futapo",
+  "name": "Futapo",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.futapo v1.6.0 (https://futapo.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "futapo.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

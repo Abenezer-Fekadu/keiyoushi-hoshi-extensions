@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_danbooru",
+  "name": "Danbooru",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.danbooru v1.6.4 (https://danbooru.donmai.us). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "danbooru.donmai.us"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

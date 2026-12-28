@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_instahentai",
+  "name": "Instahentai",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.instahentai v1.6.0 (https://instahentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "I",
+  "hosts": [
+    "instahentai.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

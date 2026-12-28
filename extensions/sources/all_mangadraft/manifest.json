@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_mangadraft",
+  "name": "Manga Draft",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangadraft v1.6.2 (https://www.mangadraft.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.mangadraft.com"
+  ],
+  "minRequestIntervalMs": 500
+}

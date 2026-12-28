@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_jmanga",
+  "name": "Jmanga",
+  "version": 106016,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.jmanga v1.6.16 (https://jmanga.review). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "jmanga.review"
+  ],
+  "minRequestIntervalMs": 500
+}

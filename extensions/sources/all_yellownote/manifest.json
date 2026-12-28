@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_yellownote",
+  "name": "YellowNote",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "zh-hans",
+    "zh-hant",
+    "en",
+    "es",
+    "ko"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.yellownote v1.6.3 (https://xchina.co). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "xchina.co",
+    "tw.xchina.co",
+    "en.xchina.co",
+    "es.xchina.co",
+    "kr.xchina.co"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

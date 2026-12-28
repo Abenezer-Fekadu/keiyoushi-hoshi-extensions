@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_comicstracker",
+  "name": "Comics Tracker",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.comicstracker v1.6.2 (https://comics-tracker.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "comics-tracker.net"
+  ],
+  "minRequestIntervalMs": 500
+}

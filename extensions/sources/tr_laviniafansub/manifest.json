@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_laviniafansub",
+  "name": "Lavinia Fansub",
+  "version": 106076,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.laviniafansub v1.6.76 (https://laviniafansub.my). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "laviniafansub.my"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

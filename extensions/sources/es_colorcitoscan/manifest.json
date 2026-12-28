@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_colorcitoscan",
+  "name": "Colorcito Scan",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.colorcitoscan v1.6.5 (https://coloresito.site). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "coloresito.site",
+    "colorcitotoons.site"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_areakomik",
+  "name": "Area Komik",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.areakomik v1.6.2 (https://areakomik.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "areakomik.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

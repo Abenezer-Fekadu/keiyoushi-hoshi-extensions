@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_hentaipaw",
+  "name": "HentaiPaw",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.hentaipaw v1.6.2 (https://hentaipaw.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaipaw.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

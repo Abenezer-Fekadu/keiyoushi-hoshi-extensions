@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_saymanhwa",
+  "name": "SayManhwa",
+  "version": 106006,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fil",
+    "fr",
+    "id",
+    "ja",
+    "pt",
+    "th",
+    "vi",
+    "zh-hans",
+    "zh-hant"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.saymanhwa v1.6.6 (https://saymanhwa.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "saymanhwa.net",
+    "saycomic.com"
+  ],
+  "minRequestIntervalMs": 500
+}

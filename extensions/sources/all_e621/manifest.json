@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_e621",
+  "name": "e621",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.e621 v1.6.2 (https://e621.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "E",
+  "hosts": [
+    "e621.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

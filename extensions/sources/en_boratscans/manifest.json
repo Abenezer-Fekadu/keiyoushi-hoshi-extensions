@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_boratscans",
+  "name": "Borat Scans",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.boratscans v1.6.69 (https://boratscans.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "boratscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

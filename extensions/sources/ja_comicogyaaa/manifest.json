@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_comicogyaaa",
+  "name": "Comic Ogyaaa",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.comicogyaaa v1.6.3 (https://comic-ogyaaa.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "comic-ogyaaa.com"
+  ],
+  "minRequestIntervalMs": 500
+}

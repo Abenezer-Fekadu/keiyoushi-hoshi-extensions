@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_adonisfansub",
+  "name": "Adonis Fansub",
+  "version": 106053,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.adonisfansub v1.6.53 (https://manga.adonisfansub.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "manga.adonisfansub.com"
+  ],
+  "minRequestIntervalMs": 500
+}

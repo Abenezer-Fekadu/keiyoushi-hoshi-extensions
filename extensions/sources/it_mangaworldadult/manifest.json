@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_mangaworldadult",
+  "name": "MangaworldAdult",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.it.mangaworldadult v1.6.4 (https://www.mangaworldadult.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.mangaworldadult.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_plumics",
+  "name": "Plumics",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "fr",
+    "en",
+    "es"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.plumics v1.6.2 (https://plumics.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "plumics.com"
+  ],
+  "minRequestIntervalMs": 500
+}

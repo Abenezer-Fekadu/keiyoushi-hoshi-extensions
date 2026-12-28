@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_topcomicpornonet",
+  "name": "TopComicPorno.net",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.topcomicpornonet v1.6.70 (https://topcomicporno.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "topcomicporno.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

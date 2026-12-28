@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_newtoon",
+  "name": "NewToon (unoriginal)",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.newtoon v1.6.0 (https://newtoon336.asia). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "newtoon336.asia"
+  ],
+  "minRequestIntervalMs": 500
+}

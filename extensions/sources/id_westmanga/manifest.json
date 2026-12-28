@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_westmanga",
+  "name": "West Manga",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.westmanga v1.6.7 (https://v1.westmanga.my). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "v1.westmanga.my",
+    "v1.westmanga.top"
+  ],
+  "minRequestIntervalMs": 500
+}

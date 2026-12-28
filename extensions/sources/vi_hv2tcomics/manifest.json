@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_hv2tcomics",
+  "name": "Học Viện 2Ten",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.hv2tcomics v1.6.5 (https://hv2tcomics.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hv2tcomics.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

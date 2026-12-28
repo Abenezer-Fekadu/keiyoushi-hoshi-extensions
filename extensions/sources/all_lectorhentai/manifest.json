@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_lectorhentai",
+  "name": "Lector Hentai",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "es",
+    "en",
+    "pt-br",
+    "fr",
+    "ru"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.lectorhentai v1.6.3 (https://lectorhentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "lectorhentai.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

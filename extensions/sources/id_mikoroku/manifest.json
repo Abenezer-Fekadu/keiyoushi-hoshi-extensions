@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_mikoroku",
+  "name": "MikoRoku",
+  "version": 106025,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.mikoroku v1.6.25 (https://mikoroku.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mikoroku.com",
+    "mikoroku.top"
+  ],
+  "minRequestIntervalMs": 500
+}

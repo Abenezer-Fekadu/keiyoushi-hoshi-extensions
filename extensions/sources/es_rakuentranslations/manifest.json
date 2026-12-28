@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_rakuentranslations",
+  "name": "Rakuen Translations",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.rakuentranslations v1.6.3 (https://rakuentranslations.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "rakuentranslations.com"
+  ],
+  "minRequestIntervalMs": 500
+}

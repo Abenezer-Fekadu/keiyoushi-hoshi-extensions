@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_nuxscans",
+  "name": "Nux Scans",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.nuxscans v1.6.2 (https://nuxscans-comics.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "nuxscans-comics.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

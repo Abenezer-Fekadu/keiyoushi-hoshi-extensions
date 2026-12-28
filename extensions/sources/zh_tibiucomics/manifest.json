@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_tibiucomics",
+  "name": "TIBIU Comics",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.tibiucomics v1.6.5 (https://comic.tibiu.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "comic.tibiu.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

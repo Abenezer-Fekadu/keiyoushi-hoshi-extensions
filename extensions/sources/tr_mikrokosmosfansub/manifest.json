@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_mikrokosmosfansub",
+  "name": "Mikrokosmos Fansub",
+  "version": 106021,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.mikrokosmosfansub v1.6.21 (https://mikrokosmos.fans). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mikrokosmos.fans"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

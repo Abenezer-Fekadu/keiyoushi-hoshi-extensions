@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_namicomi",
+  "name": "NamiComi",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "ar",
+    "bg",
+    "ca",
+    "zh-hans",
+    "zh-hant",
+    "cs",
+    "da",
+    "fil",
+    "fr",
+    "de",
+    "he",
+    "hi",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "ms",
+    "pl",
+    "pt-br",
+    "pt",
+    "ru",
+    "es-419",
+    "es",
+    "th",
+    "tr",
+    "uk"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.namicomi v1.6.5 (https://namicomi.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "namicomi.com"
+  ],
+  "minRequestIntervalMs": 500
+}

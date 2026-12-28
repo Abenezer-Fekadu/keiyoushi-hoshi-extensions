@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_pandasuki",
+  "name": "Panda Suki",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.pandasuki v1.6.2 (https://pandasuki.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "pandasuki.net"
+  ],
+  "minRequestIntervalMs": 500
+}

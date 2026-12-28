@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_hotcabaretscan",
+  "name": "Hot Cabaret Scan",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.hotcabaretscan v1.6.70 (https://hotcabaretscan.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hotcabaretscan.com"
+  ],
+  "minRequestIntervalMs": 500
+}

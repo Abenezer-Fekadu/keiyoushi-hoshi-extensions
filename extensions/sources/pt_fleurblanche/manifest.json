@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_fleurblanche",
+  "name": "Fleur Blanche",
+  "version": 106076,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.fleurblanche v1.6.76 (https://squadxfbs.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "squadxfbs.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

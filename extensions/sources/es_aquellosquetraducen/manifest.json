@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_aquellosquetraducen",
+  "name": "Aquellos Que Traducen Scan",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.aquellosquetraducen v1.6.3 (https://aquellosquetraducen.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "aquellosquetraducen.com"
+  ],
+  "minRequestIntervalMs": 500
+}

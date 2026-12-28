@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_milftoon",
+  "name": "Milftoon",
+  "version": 106060,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.milftoon v1.6.60 (https://milftoon.xxx). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "milftoon.xxx"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

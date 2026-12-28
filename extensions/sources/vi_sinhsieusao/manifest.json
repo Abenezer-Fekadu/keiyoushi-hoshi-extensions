@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_sinhsieusao",
+  "name": "SinhSieuSao",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.sinhsieusao v1.6.5 (https://sinhsieusao.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "sinhsieusao.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

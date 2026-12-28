@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_crotpedia",
+  "name": "CrotPedia",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.crotpedia v1.6.7 (https://crotpedia.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "crotpedia.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

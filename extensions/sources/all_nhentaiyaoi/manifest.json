@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_nhentaiyaoi",
+  "name": "nHentai Yaoi",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.nhentaiyaoi v1.6.69 (https://nhentaiyaoi.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "nhentaiyaoi.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

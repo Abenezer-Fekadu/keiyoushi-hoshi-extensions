@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_manhwaonline",
+  "name": "ManhwaOnline",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.manhwaonline v1.6.69 (https://manhwa-online.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "manhwa-online.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

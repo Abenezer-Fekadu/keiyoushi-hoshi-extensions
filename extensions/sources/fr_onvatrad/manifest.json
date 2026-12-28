@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_onvatrad",
+  "name": "Onvatrad",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.onvatrad v1.6.0 (https://onvatrad.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "O",
+  "hosts": [
+    "onvatrad.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

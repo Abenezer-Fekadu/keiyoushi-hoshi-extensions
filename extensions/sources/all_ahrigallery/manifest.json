@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_ahrigallery",
+  "name": "Ahri Gallery",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all",
+    "ja",
+    "en",
+    "zh",
+    "ko",
+    "es",
+    "ru",
+    "pt-br",
+    "fr",
+    "it",
+    "th",
+    "vi",
+    "de",
+    "pl",
+    "hu",
+    "nl"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.ahrigallery v1.6.2 (https://ahri-gallery.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "ahri-gallery.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

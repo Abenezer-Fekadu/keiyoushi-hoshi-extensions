@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_tiamanhwa",
+  "name": "Tia Manhwa",
+  "version": 106072,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.tiamanhwa v1.6.72 (https://tiamanhwa.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "tiamanhwa.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

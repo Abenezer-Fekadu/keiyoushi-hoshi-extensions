@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_tongli",
+  "name": "Tongli",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.tongli v1.6.3 (https://ebook.tongli.com.tw). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "ebook.tongli.com.tw"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_tappytoon",
+  "name": "Tappytoon",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "fr",
+    "de"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.tappytoon v1.6.7 (https://www.tappytoon.com/en). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "www.tappytoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

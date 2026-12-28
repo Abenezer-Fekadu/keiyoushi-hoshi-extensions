@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_goctruyentranhvui",
+  "name": "Goc Truyen Tranh Vui",
+  "version": 106023,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.goctruyentranhvui v1.6.23 (https://goctruyentranhvui41.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "goctruyentranhvui41.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_nakedpics",
+  "name": "NakedPics",
+  "version": 106000,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.nakedpics v1.6.0 (https://hotnakedwomen.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "hotnakedwomen.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

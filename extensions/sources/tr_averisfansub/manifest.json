@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_averisfansub",
+  "name": "Averis Fansub",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.averisfansub v1.6.69 (https://averisfansub.site). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "averisfansub.site"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

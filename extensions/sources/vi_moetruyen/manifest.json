@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_moetruyen",
+  "name": "MoeTruyen",
+  "version": 106025,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.moetruyen v1.6.25 (https://moetruyen.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "moetruyen.net",
+    "truyen.moe"
+  ],
+  "minRequestIntervalMs": 500
+}

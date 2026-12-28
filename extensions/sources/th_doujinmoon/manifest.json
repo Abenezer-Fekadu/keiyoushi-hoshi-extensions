@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_doujinmoon",
+  "name": "Doujin Moon",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.doujinmoon v1.6.4 (https://doujinmoon.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "doujinmoon.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_sugocomics",
+  "name": "Sugo Comics",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.sugocomics v1.6.3 (https://nadeshiko-shoten.jp). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "nadeshiko-shoten.jp"
+  ],
+  "minRequestIntervalMs": 500
+}

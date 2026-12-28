@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_nexusscanlation",
+  "name": "NexusScanlation",
+  "version": 106009,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.nexusscanlation v1.6.9 (https://nexusscanlation.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "nexusscanlation.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

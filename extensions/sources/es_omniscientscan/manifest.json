@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_omniscientscan",
+  "name": "Omniscient Scan",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.omniscientscan v1.6.2 (https://omniscan.site). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "O",
+  "hosts": [
+    "omniscan.site"
+  ],
+  "minRequestIntervalMs": 500
+}

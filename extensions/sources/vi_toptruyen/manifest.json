@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_toptruyen",
+  "name": "Top Truyen",
+  "version": 106056,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.toptruyen v1.6.56 (https://www.toptruyenzone15.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "www.toptruyenzone15.com"
+  ],
+  "minRequestIntervalMs": 500
+}

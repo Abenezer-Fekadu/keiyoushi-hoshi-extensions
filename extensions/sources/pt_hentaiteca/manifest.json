@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_hentaiteca",
+  "name": "Hentai Teca",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.hentaiteca v1.6.69 (https://hentaiteca.online). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaiteca.online"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

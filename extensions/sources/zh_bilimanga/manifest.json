@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_bilimanga",
+  "name": "BiliManga",
+  "version": 106020,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.bilimanga v1.6.20 (https://www.bilimanga.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "www.bilimanga.net"
+  ],
+  "minRequestIntervalMs": 500
+}

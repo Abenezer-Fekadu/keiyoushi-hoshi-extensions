@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_acervohentai",
+  "name": "Acervo Hentai",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.acervohentai v1.6.70 (https://acervohentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "acervohentai.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

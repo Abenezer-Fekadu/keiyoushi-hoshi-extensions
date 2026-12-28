@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_hentaideck",
+  "name": "HentaiDeck",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.hentaideck v1.6.3 (https://hentaideck.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaideck.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

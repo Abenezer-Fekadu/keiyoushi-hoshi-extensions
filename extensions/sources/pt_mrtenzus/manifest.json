@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_mrtenzus",
+  "name": "MR Tenzus",
+  "version": 106071,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.mrtenzus v1.6.71 (https://mrtenzus.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mrtenzus.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

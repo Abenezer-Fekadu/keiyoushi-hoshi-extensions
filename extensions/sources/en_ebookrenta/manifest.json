@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_ebookrenta",
+  "name": "EbookRenta",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.ebookrenta v1.6.5 (https://www.ebookrenta.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "E",
+  "hosts": [
+    "www.ebookrenta.com"
+  ],
+  "minRequestIntervalMs": 500
+}

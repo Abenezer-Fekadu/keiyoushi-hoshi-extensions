@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ja_raw1001",
+  "name": "Raw1001",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ja",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ja.raw1001 v1.6.2 (https://raw1001.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "raw1001.net",
+    "rawkuro.net"
+  ],
+  "minRequestIntervalMs": 500
+}

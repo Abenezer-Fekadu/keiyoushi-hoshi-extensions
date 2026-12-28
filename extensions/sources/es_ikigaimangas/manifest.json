@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_ikigaimangas",
+  "name": "Ikigai Mangas",
+  "version": 106048,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.ikigaimangas v1.6.48 (https://visualikigai.cmpunjabrashancard.pk). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "I",
+  "hosts": [
+    "visualikigai.cmpunjabrashancard.pk"
+  ],
+  "minRequestIntervalMs": 500
+}

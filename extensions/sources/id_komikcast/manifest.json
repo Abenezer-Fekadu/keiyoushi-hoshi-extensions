@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_komikcast",
+  "name": "VoraToon",
+  "version": 106092,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.komikcast v1.6.92 (https://voratoon.co). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "V",
+  "hosts": [
+    "voratoon.co"
+  ],
+  "minRequestIntervalMs": 500
+}

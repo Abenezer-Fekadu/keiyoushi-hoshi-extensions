@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_exhentainetbr",
+  "name": "ExHentai.net.br",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.exhentainetbr v1.6.1 (https://exhentai.net.br). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "E",
+  "hosts": [
+    "exhentai.net.br"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

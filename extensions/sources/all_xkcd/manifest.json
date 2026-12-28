@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_xkcd",
+  "name": "xkcd",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "es",
+    "zh",
+    "fr",
+    "ru"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.xkcd v1.6.2 (https://xkcd.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "X",
+  "hosts": [
+    "xkcd.com",
+    "es.xkcd.com",
+    "xkcd.tw",
+    "xkcd.lapin.org",
+    "xkcd.ru"
+  ],
+  "minRequestIntervalMs": 500
+}

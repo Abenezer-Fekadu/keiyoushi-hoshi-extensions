@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_seraphicdeviltry",
+  "name": "SeraphicDeviltry",
+  "version": 106071,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "es"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.seraphicdeviltry v1.6.71 (https://seraphic-deviltry.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "seraphic-deviltry.com",
+    "spanish.seraphic-deviltry.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

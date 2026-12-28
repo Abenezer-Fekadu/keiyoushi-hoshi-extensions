@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_moondaisyscans",
+  "name": "Moon Daisy Scans",
+  "version": 106010,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.moondaisyscans v1.6.10 (https://moondaisyscans.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "moondaisyscans.xyz"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

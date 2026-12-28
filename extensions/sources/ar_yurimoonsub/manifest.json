@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_yurimoonsub",
+  "name": "Yuri Moon Sub",
+  "version": 106024,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ar.yurimoonsub v1.6.24 (https://yurimoonsub.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "yurimoonsub.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

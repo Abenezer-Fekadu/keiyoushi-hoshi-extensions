@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_megahentai",
+  "name": "MegaHentai",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.megahentai v1.6.2 (https://megahentai.biz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "megahentai.biz"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

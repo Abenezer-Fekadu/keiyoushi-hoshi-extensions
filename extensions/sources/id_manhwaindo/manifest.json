@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_manhwaindo",
+  "name": "Manhwa Indo",
+  "version": 106016,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.manhwaindo v1.6.16 (https://www.manhwaindo.my). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.manhwaindo.my"
+  ],
+  "minRequestIntervalMs": 500
+}

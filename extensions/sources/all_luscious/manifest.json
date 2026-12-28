@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_luscious",
+  "name": "Luscious",
+  "version": 106010,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "ja",
+    "es",
+    "it",
+    "de",
+    "fr",
+    "zh",
+    "ko",
+    "th",
+    "all",
+    "pt-br"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.luscious v1.6.10 (https://www.luscious.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "www.luscious.net",
+    "members.luscious.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_manhuagui",
+  "name": "ManHuaGui",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.manhuagui v1.6.2 (https://www.manhuagui.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.manhuagui.com",
+    "tw.manhuagui.com",
+    "www.mhgui.com",
+    "tw.mhgui.com"
+  ],
+  "minRequestIntervalMs": 500
+}

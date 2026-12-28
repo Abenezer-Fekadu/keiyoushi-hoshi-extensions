@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_sushiscanst",
+  "name": "Sushiscan (unoriginal)",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.sushiscanst v1.6.2 (https://sushiscan.st). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "sushiscan.st"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwa18today",
+  "name": "Manhwa18.today",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.manhwa18today v1.6.69 (https://www.manhwa18.today). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.manhwa18.today"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

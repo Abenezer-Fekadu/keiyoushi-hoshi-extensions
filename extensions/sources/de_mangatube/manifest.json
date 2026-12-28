@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "de_mangatube",
+  "name": "Manga Tube",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "de",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.de.mangatube v1.6.3 (https://manga-tube.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "manga-tube.me"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_oblivionscans",
+  "name": "Oblivion Scans",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.oblivionscans v1.6.4 (https://oblivionscans.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "O",
+  "hosts": [
+    "oblivionscans.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

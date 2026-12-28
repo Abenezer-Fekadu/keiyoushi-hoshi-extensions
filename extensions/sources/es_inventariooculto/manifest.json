@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_inventariooculto",
+  "name": "Inventario Oculto",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.inventariooculto v1.6.70 (https://inventariooculto.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "I",
+  "hosts": [
+    "inventariooculto.com"
+  ],
+  "minRequestIntervalMs": 500
+}

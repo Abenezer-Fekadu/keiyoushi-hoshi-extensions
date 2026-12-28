@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_rumanhuaunoriginal",
+  "name": "Rumanhua (unoriginal)",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.rumanhuaunoriginal v1.6.1 (https://m.rumanhua.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "m.rumanhua.org"
+  ],
+  "minRequestIntervalMs": 500
+}

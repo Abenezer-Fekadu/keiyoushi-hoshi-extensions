@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_favcomic",
+  "name": "Kutoon",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "zh",
+    "zh-hant"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.favcomic v1.6.7 (https://www.kutoon.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "www.kutoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

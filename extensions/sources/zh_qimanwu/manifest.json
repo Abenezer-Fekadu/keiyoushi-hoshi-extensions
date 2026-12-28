@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_qimanwu",
+  "name": "Qimanwu",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.qimanwu v1.6.5 (https://www.qimanwu.app). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "Q",
+  "hosts": [
+    "www.qimanwu.app"
+  ],
+  "minRequestIntervalMs": 500
+}

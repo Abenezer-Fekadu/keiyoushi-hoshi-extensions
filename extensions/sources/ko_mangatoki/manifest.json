@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_mangatoki",
+  "name": "Mangatoki",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.mangatoki v1.6.2 (https://mg.mangatoki2.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mg.mangatoki2.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

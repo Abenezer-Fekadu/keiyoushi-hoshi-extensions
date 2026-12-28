@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_xxxyaoi",
+  "name": "XXX Yaoi",
+  "version": 106082,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.xxxyaoi v1.6.82 (https://3xyaoi.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "X",
+  "hosts": [
+    "3xyaoi.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

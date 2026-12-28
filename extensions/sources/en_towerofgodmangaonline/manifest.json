@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_towerofgodmangaonline",
+  "name": "Tower Of God Manga Online",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.towerofgodmangaonline v1.6.4 (https://w85.thetowerofgod.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "w85.thetowerofgod.com"
+  ],
+  "minRequestIntervalMs": 500
+}

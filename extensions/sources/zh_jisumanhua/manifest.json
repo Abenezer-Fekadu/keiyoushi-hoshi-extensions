@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_jisumanhua",
+  "name": "Jisu Manhua",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.jisumanhua v1.6.3 (https://www.1kkk.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "www.1kkk.com"
+  ],
+  "minRequestIntervalMs": 500
+}

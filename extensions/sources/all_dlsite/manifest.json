@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_dlsite",
+  "name": "DLsite",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "ja",
+    "en",
+    "zh-hans",
+    "zh-hant",
+    "ko",
+    "es",
+    "fr",
+    "id",
+    "th",
+    "vi",
+    "pt-br"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.dlsite v1.6.1 (https://www.dlsite.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "www.dlsite.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_truyentvn",
+  "name": "TruyenTVN",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.truyentvn v1.6.4 (https://truyentvn.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "truyentvn.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

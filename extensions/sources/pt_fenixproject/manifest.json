@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_fenixproject",
+  "name": "Fenix Project",
+  "version": 106061,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.fenixproject v1.6.61 (https://fenixproject.website). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "fenixproject.website"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

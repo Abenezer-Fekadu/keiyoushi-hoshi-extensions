@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_inkapk",
+  "name": "Inkapk",
+  "version": 106073,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.inkapk v1.6.73 (https://inka.noveltraduz.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "I",
+  "hosts": [
+    "inka.noveltraduz.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

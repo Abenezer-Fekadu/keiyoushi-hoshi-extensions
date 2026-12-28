@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_theexiledheavyknightmangaonline",
+  "name": "Read The Exiled Heavy Knight Manga Online",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.theexiledheavyknightmangaonline v1.6.4 (https://w4.theexiledheavyknight.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "w4.theexiledheavyknight.com"
+  ],
+  "minRequestIntervalMs": 500
+}

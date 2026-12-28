@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_myreadingmanga",
+  "name": "MyReadingManga",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "ar",
+    "id",
+    "zh",
+    "en",
+    "de",
+    "it",
+    "ja",
+    "ko",
+    "pt-br",
+    "ru",
+    "es",
+    "tr",
+    "vi"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.myreadingmanga v1.6.4 (https://myreadingmanga.info). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "myreadingmanga.info"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

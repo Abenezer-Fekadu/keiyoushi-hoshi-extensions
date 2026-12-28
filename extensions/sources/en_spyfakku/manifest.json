@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_spyfakku",
+  "name": "SpyFakku",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.spyfakku v1.6.3 (https://hentalk.pw). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "hentalk.pw",
+    "fakku.cc",
+    "fakkuonion.airdns.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

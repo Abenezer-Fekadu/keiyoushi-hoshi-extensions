@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_dongmanmanhua",
+  "name": "Dongman Manhua",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "zh-hans",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.dongmanmanhua v1.6.2 (https://www.dongmanmanhua.cn). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "www.dongmanmanhua.cn"
+  ],
+  "minRequestIntervalMs": 500
+}

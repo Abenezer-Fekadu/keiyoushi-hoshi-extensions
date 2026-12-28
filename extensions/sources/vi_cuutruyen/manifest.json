@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_cuutruyen",
+  "name": "CuuTruyen",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.cuutruyen v1.6.4 (https://cuutruyen.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "cuutruyen.net",
+    "hetcuutruyen.net"
+  ],
+  "minRequestIntervalMs": 500
+}

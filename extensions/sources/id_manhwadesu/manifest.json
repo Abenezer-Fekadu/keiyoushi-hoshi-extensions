@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_manhwadesu",
+  "name": "ManhwaDesu",
+  "version": 106019,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.manhwadesu v1.6.19 (https://manhwadesu.email). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "manhwadesu.email"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_kumopoi",
+  "name": "KumoPoi",
+  "version": 106008,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.id.kumopoi v1.6.8 (https://beta.kumopoi.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "beta.kumopoi.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

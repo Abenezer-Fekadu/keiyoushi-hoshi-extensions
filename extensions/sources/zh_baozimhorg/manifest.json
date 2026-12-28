@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_baozimhorg",
+  "name": "GoDa",
+  "version": 106040,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.baozimhorg v1.6.40 (https://baozimh.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "baozimh.org",
+    "godamh.com",
+    "m.baozimh.one",
+    "bzmh.org",
+    "g-mh.org",
+    "m.g-mh.org"
+  ],
+  "minRequestIntervalMs": 500
+}

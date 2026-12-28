@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_dualeotruyen",
+  "name": "Dua Leo Truyen",
+  "version": 106045,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.dualeotruyen v1.6.45 (https://dualeotruyenil.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "dualeotruyenil.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

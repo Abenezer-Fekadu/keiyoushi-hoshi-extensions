@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_nameetoon",
+  "name": "NameeToon",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.ko.nameetoon v1.6.2 (https://namee134.asia). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "namee134.asia",
+    "mtoon174.asia",
+    "foc145.asia"
+  ],
+  "minRequestIntervalMs": 500
+}

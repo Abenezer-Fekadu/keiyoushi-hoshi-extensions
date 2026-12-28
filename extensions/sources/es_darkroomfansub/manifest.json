@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_darkroomfansub",
+  "name": "Dark Room Fansub",
+  "version": 106024,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.darkroomfansub v1.6.24 (https://lector-darkroomfansub.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "lector-darkroomfansub.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

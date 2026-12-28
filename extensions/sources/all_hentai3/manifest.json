@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_hentai3",
+  "name": "3Hentai",
+  "version": 106010,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all",
+    "en",
+    "ja",
+    "ko",
+    "zh",
+    "es",
+    "pt",
+    "id",
+    "jv",
+    "tl",
+    "vi",
+    "th",
+    "my",
+    "tr",
+    "ru",
+    "uk",
+    "pl",
+    "de",
+    "it",
+    "fr",
+    "nl",
+    "cs",
+    "hu",
+    "bg",
+    "is",
+    "la",
+    "ar",
+    "ceb"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.hentai3 v1.6.10 (https://3hentai.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "3",
+  "hosts": [
+    "3hentai.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

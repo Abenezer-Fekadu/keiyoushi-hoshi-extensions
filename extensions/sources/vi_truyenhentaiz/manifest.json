@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_truyenhentaiz",
+  "name": "TruyenHentaiz",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.truyenhentaiz v1.6.4 (https://truyenhentaiz.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "truyenhentaiz.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

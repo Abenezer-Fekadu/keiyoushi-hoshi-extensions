@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_mimihentai",
+  "name": "MiMiHentai",
+  "version": 106010,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.vi.mimihentai v1.6.10 (https://mimihentai.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mimihentai.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

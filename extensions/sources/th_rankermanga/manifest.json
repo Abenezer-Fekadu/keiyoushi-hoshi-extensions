@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_rankermanga",
+  "name": "Ranker-Manga",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.th.rankermanga v1.6.7 (https://www.ranker-manga.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "www.ranker-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

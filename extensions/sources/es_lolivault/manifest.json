@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_lolivault",
+  "name": "Lolivault",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.es.lolivault v1.6.7 (https://lector.lolivault.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "lector.lolivault.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

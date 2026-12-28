@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_allporncomicsco",
+  "name": "AllPornComics.co",
+  "version": 106071,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.allporncomicsco v1.6.71 (https://allporncomics.co). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "allporncomics.co"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

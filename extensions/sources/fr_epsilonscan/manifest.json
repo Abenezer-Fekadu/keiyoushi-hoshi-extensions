@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_epsilonscan",
+  "name": "Epsilon Scan",
+  "version": 106007,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.epsilonscan v1.6.7 (https://epsilonscan.to). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "E",
+  "hosts": [
+    "epsilonscan.to"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

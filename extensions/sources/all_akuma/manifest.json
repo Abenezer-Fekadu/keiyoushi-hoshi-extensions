@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_akuma",
+  "name": "Akuma",
+  "version": 106013,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all",
+    "en",
+    "id",
+    "jv",
+    "ca",
+    "ceb",
+    "cs",
+    "da",
+    "de",
+    "et",
+    "es",
+    "eo",
+    "fr",
+    "it",
+    "hi",
+    "hu",
+    "nl",
+    "pl",
+    "pt",
+    "vi",
+    "tr",
+    "ru",
+    "uk",
+    "ar",
+    "ko",
+    "zh",
+    "ja"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.akuma v1.6.13 (https://akuma.moe). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "akuma.moe"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

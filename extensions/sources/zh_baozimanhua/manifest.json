@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_baozimanhua",
+  "name": "Baozi Manhua",
+  "version": 106035,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.zh.baozimanhua v1.6.35 (https://cn.baozimh.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "cn.baozimh.com",
+    "tw.baozimh.com",
+    "www.baozimh.com",
+    "cn.webmota.com",
+    "tw.webmota.com",
+    "www.webmota.com",
+    "cn.kukuc.co",
+    "tw.kukuc.co",
+    "www.kukuc.co",
+    "cn.twmanga.com",
+    "tw.twmanga.com",
+    "www.twmanga.com",
+    "cn.dinnerku.com",
+    "tw.dinnerku.com",
+    "www.dinnerku.com",
+    "appcn.baozimh.com",
+    "appgb.baozimh.com"
+  ],
+  "minRequestIntervalMs": 500
+}

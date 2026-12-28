@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_harimangauscom",
+  "name": "HariManga.us.com",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.harimangauscom v1.6.1 (https://www.harimanga.us.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "www.harimanga.us.com"
+  ],
+  "minRequestIntervalMs": 500
+}

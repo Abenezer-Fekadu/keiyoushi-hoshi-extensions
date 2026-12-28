@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_inkrush",
+  "name": "Inkwell",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.inkrush v1.6.4 (https://inkwelt.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "I",
+  "hosts": [
+    "inkwelt.xyz"
+  ],
+  "minRequestIntervalMs": 500
+}

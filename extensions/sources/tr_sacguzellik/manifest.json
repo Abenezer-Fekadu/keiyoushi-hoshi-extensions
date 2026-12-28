@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_sacguzellik",
+  "name": "Saç Güzellik",
+  "version": 106069,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.sacguzellik v1.6.69 (https://www.sacguzellik.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "www.sacguzellik.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_battleinfivesecondsaftermeeting",
+  "name": "Battle In 5 Seconds After Meeting",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.battleinfivesecondsaftermeeting v1.6.70 (https://www.deatte5.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "www.deatte5.com"
+  ],
+  "minRequestIntervalMs": 500
+}

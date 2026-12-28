@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_toomics",
+  "name": "Toomics",
+  "version": 106003,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "zh-hans",
+    "zh-hant",
+    "es-419",
+    "es",
+    "it",
+    "de",
+    "fr",
+    "pt-br",
+    "ja",
+    "ko",
+    "th"
+  ],
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.toomics v1.6.3 (https://global.toomics.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "global.toomics.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

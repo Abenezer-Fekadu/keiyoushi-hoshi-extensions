@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_japscan",
+  "name": "Japscan",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.japscan v1.6.5 (https://www.japscan.foo). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "www.japscan.foo"
+  ],
+  "minRequestIntervalMs": 500
+}

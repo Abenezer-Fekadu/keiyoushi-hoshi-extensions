@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangaowlio",
+  "name": "MangaOwl.io (unoriginal)",
+  "version": 106070,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangaowlio v1.6.70 (https://mangaowl.io). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mangaowl.io"
+  ],
+  "minRequestIntervalMs": 500
+}

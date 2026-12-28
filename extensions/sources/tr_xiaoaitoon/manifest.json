@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_xiaoaitoon",
+  "name": "Xiaoaitoon",
+  "version": 106002,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.xiaoaitoon v1.6.2 (https://xiaoaitoon.org.tr). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Keiyoushi (converted stub)",
+  "icon": "X",
+  "hosts": [
+    "xiaoaitoon.org.tr"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}
