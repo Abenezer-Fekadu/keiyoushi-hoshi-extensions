@@ -72,11 +72,14 @@
   "types": [
     "manga"
   ],
-  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangadex v1.6.9 (https://mangadex.org). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "description": "Manga from MangaDex (https://mangadex.org). Converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangadex v1.6.9 with a working Hoshi JS implementation.",
+  "author": "Abenezer Fekadu / Keiyoushi",
   "icon": "M",
   "hosts": [
-    "mangadex.org"
+    "mangadex.org",
+    "api.mangadex.org",
+    "uploads.mangadex.org",
+    "*.mangadex.network"
   ],
   "minRequestIntervalMs": 500
 }

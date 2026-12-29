@@ -8,8 +8,10 @@ Keiyoushi extensions are **compiled Android APKs/JARs** written in Kotlin/JVM. T
 
 Because of that:
 - All **1,838** extensions from Keiyoushi `index.pb` are converted into schema-valid Hoshi manifests, source folders, built JS scripts, and `extensions/index.json` entries with verified SHA-256 digests.
-- **1** extension (`en_mangahere`) embeds the real working JavaScript scraper from [`Abenezer-Fekadu/hoshi-extensions`](https://github.com/Abenezer-Fekadu/hoshi-extensions) (with its required CDN hosts merged into `manifest.hosts`).
-- **1,837** extensions are runnable **metadata stubs**: they register `browse`, `search`, `details`, and `pages` with `registerSource(...)` and throw a clear message explaining where to implement the site scraper (`extensions/sources/<id>/main.js` or `site.json`).
+- **2** extensions are implemented:
+  - `all_mangadex` — JSON REST API scraper ported from Keiyoushi's `MangaDex.kt` (`api.mangadex.org`, `uploads.mangadex.org`, `*.mangadex.network`), supporting multi-language selection via `settings.language`.
+  - `en_mangahere` — HTML scraper embedded from [`Abenezer-Fekadu/hoshi-extensions`](https://github.com/Abenezer-Fekadu/hoshi-extensions) (with its required CDN hosts merged into `manifest.hosts`).
+- **1,836** extensions are runnable **metadata stubs**: they register `browse`, `search`, `details`, and `pages` with `registerSource(...)` and throw a clear message explaining where to implement the site scraper (`extensions/sources/<id>/main.js` or `site.json`).
 
 ## Repository structure
 

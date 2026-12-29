@@ -34,16 +34,24 @@ CONTENT_WARNING_SAFE = 1
 CONTENT_WARNING_MIXED = 2
 CONTENT_WARNING_NSFW = 3
 
-# Extra CDN hosts required by the working MangaHere Hoshi implementation.
-MANGAHERE_EXTRA_HOSTS = [
-    "mangahere.cc",
-    "*.mangahere.cc",
-    "www.mangahere.co",
-    "*.mangahere.co",
-    "zjcdn.mangahere.org",
-    "fmcdn.mangahere.com",
-    "static.mangahere.cc",
-]
+# Extra CDN/API hosts required by implemented Hoshi extensions.
+EXTRA_HOSTS_BY_ID = {
+    "en_mangahere": [
+        "mangahere.cc",
+        "*.mangahere.cc",
+        "www.mangahere.co",
+        "*.mangahere.co",
+        "zjcdn.mangahere.org",
+        "fmcdn.mangahere.com",
+        "static.mangahere.cc",
+    ],
+    "all_mangadex": [
+        "mangadex.org",
+        "api.mangadex.org",
+        "uploads.mangadex.org",
+        "*.mangadex.network",
+    ],
+}
 
 
 def _read_varint(buf: bytes, pos: int) -> tuple[int, int]:
@@ -283,9 +291,9 @@ def build_manifest(
         desc = (
             f"Manga from {ext['name']} ({primary_url}). "
             f"Converted from Keiyoushi {ext['packageName']} v{ext['versionName']} "
-            f"with a working Hoshi JS implementation from hoshi-extensions."
+            f"with a working Hoshi JS implementation."
         )
-        author = "Abenezer Fekadu / Keiyoushi metadata"
+        author = "Abenezer Fekadu / Keiyoushi"
     else:
         url_part = f" ({primary_url})" if primary_url else ""
         desc = (
@@ -397,7 +405,7 @@ def main() -> None:
         impl_path = impl_map.get(hoshi_id)
         is_impl = impl_path is not None
 
-        extra_hosts = MANGAHERE_EXTRA_HOSTS if hoshi_id == "en_mangahere" and is_impl else None
+        extra_hosts = EXTRA_HOSTS_BY_ID.get(hoshi_id) if is_impl else None
         manifest = build_manifest(
             ext,
             hoshi_id,

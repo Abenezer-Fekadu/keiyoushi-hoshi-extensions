@@ -3082,16 +3082,19 @@
         "types": [
           "manga"
         ],
-        "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangadex v1.6.9 (https://mangadex.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Keiyoushi (converted stub)",
+        "description": "Manga from MangaDex (https://mangadex.org). Converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangadex v1.6.9 with a working Hoshi JS implementation.",
+        "author": "Abenezer Fekadu / Keiyoushi",
         "icon": "M",
         "hosts": [
-          "mangadex.org"
+          "mangadex.org",
+          "api.mangadex.org",
+          "uploads.mangadex.org",
+          "*.mangadex.network"
         ],
         "minRequestIntervalMs": 500
       },
       "script": "built/all_mangadex.js",
-      "sha256": "58c79c9f6c79863340f00dcac47461845e95150c3a5eb1b8855710a17bea3e0e"
+      "sha256": "f1318bbf632a78c48985faab9b997b9825f944a3128a83bab580af183848e34f"
     },
     {
       "manifest": {
@@ -12783,8 +12786,8 @@
         "types": [
           "manga"
         ],
-        "description": "Manga from Mangahere (https://www.mangahere.cc). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahere v1.6.5 with a working Hoshi JS implementation from hoshi-extensions.",
-        "author": "Abenezer Fekadu / Keiyoushi metadata",
+        "description": "Manga from Mangahere (https://www.mangahere.cc). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahere v1.6.5 with a working Hoshi JS implementation.",
+        "author": "Abenezer Fekadu / Keiyoushi",
         "icon": "M",
         "hosts": [
           "www.mangahere.cc",
