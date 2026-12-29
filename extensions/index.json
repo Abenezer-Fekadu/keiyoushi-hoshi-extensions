@@ -12644,16 +12644,18 @@
         "types": [
           "manga"
         ],
-        "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahubio v1.6.52 (https://mangahub.io). Original APK is Kotlin; JS scraper not yet implemented.",
+        "description": "Manga from MangaHub (https://mangahub.io). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahubio v1.6.52 with a working Hoshi JS implementation.",
         "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
-          "mangahub.io"
+          "mangahub.io",
+          "thumb.mghcdn.com",
+          "imgx.mghcdn.com"
         ],
         "minRequestIntervalMs": 500
       },
       "script": "built/en_mangahubio.js",
-      "sha256": "2b9c0408f83081e68433e21dfc1c847914b8b56b664b9ece7da761ed9dcc3cbe"
+      "sha256": "4ceab80a4350c9e0cf3bbf19e510d635aa35c88b6e6b93da20c7f25bc53cb3be"
     },
     {
       "manifest": {
