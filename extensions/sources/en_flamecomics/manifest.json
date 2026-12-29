@@ -8,11 +8,12 @@
   "types": [
     "manga"
   ],
-  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.flamecomics v1.6.4 (https://flamecomics.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "description": "Manga from Flame Comics (https://flamecomics.xyz). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.flamecomics v1.6.4 with a working Hoshi JS implementation.",
   "author": "Abenezer Fekadu",
   "icon": "F",
   "hosts": [
-    "flamecomics.xyz"
+    "flamecomics.xyz",
+    "cdn.flamecomics.xyz"
   ],
   "minRequestIntervalMs": 500
 }
