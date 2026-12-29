@@ -13115,7 +13115,7 @@
         "types": [
           "manga"
         ],
-        "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangareadorg v1.6.72 (https://www.mangaread.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "description": "Manga from MangaRead.org (https://www.mangaread.org). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangareadorg v1.6.72 with a working Hoshi JS implementation.",
         "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
@@ -13124,7 +13124,7 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_mangareadorg.js",
-      "sha256": "70c17dcb960d21253ed9b10d5b4eb4fb1ad0adc664bb94c6f18d6a62b999f45b"
+      "sha256": "e9a68ddbc3812429ff7586842d564105e2e99956d13391524c2e06dfac226fe8"
     },
     {
       "manifest": {
