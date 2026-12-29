@@ -8,11 +8,12 @@
   "types": [
     "manga"
   ],
-  "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangapill v1.6.1 (https://mangapill.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "description": "Manga from MangaPill (https://mangapill.com). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangapill v1.6.1 with a working Hoshi JS implementation.",
   "author": "Abenezer Fekadu",
   "icon": "M",
   "hosts": [
-    "mangapill.com"
+    "mangapill.com",
+    "cdn.readdetectiveconan.com"
   ],
   "minRequestIntervalMs": 500
 }
