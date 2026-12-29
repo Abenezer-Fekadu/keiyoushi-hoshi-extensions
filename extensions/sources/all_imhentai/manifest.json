@@ -19,7 +19,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.imhentai v1.6.29 (https://imhentai.xxx). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "I",
   "hosts": [
     "imhentai.xxx"

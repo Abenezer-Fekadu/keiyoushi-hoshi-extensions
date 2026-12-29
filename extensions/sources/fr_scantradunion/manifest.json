@@ -9,7 +9,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.fr.scantradunion v1.6.2 (https://scantrad-union.com). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "S",
   "hosts": [
     "scantrad-union.com"

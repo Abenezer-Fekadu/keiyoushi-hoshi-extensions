@@ -23,7 +23,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.comicfury v1.6.1 (https://comicfury.com). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "C",
   "hosts": [
     "comicfury.com"

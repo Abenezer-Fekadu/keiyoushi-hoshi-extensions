@@ -9,7 +9,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.thedrawplay v1.6.0 (https://www.thedrawplay.com). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "T",
   "hosts": [
     "www.thedrawplay.com"

@@ -9,7 +9,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.tr.tortugaceviri v1.6.71 (https://tortugaceviri.com). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "T",
   "hosts": [
     "tortugaceviri.com"

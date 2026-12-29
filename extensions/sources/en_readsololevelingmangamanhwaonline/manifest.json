@@ -9,7 +9,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.en.readsololevelingmangamanhwaonline v1.6.4 (https://ww5.readsololeveling.org). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "R",
   "hosts": [
     "ww5.readsololeveling.org"

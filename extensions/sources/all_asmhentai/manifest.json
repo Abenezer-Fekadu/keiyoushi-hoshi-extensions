@@ -15,7 +15,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.asmhentai v1.6.16 (https://asmhentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "A",
   "hosts": [
     "asmhentai.com"

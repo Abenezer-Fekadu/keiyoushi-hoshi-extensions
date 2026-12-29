@@ -9,7 +9,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.tsundokutraducoes v1.6.14 (https://tsundoku.com.br). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "T",
   "hosts": [
     "tsundoku.com.br"

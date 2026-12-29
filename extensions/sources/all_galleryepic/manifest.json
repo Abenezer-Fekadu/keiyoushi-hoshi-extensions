@@ -13,7 +13,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.galleryepic v1.6.2 (https://galleryepic.com). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "G",
   "hosts": [
     "galleryepic.com"

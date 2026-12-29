@@ -22,7 +22,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.luscious v1.6.10 (https://www.luscious.net). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "L",
   "hosts": [
     "www.luscious.net",

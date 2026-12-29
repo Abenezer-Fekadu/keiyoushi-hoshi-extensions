@@ -16,7 +16,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.pandachaika v1.6.4 (https://panda.chaika.moe). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "P",
   "hosts": [
     "panda.chaika.moe"

@@ -20,7 +20,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangaplus v1.6.70 (https://mangaplus.shueisha.co.jp). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "M",
   "hosts": [
     "mangaplus.shueisha.co.jp"

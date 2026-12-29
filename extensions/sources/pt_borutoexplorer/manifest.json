@@ -9,7 +9,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.pt.borutoexplorer v1.6.71 (https://leitor.borutoexplorer.com.br). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "B",
   "hosts": [
     "leitor.borutoexplorer.com.br"

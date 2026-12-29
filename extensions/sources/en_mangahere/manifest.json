@@ -9,7 +9,7 @@
     "manga"
   ],
   "description": "Manga from Mangahere (https://www.mangahere.cc). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahere v1.6.5 with a working Hoshi JS implementation.",
-  "author": "Abenezer Fekadu / Keiyoushi",
+  "author": "Abenezer Fekadu",
   "icon": "M",
   "hosts": [
     "www.mangahere.cc",

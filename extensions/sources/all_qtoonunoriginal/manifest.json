@@ -15,7 +15,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.qtoonunoriginal v1.6.3 (https://qtoon.org). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "Q",
   "hosts": [
     "qtoon.org"

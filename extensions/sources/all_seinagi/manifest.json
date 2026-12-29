@@ -13,7 +13,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.seinagi v1.6.7 (https://reader.seinagi.org.es). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "S",
   "hosts": [
     "reader.seinagi.org.es",

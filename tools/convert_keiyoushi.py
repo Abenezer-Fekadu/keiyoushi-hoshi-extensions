@@ -53,6 +53,20 @@ EXTRA_HOSTS_BY_ID = {
     ],
 }
 
+# Self-hosted apps that can never work in Hoshi (need a local server URL).
+UNSUPPORTED_IDS = {
+    "all_bookorbit",
+    "all_foolslidecustomizable",
+    "all_jellyfin",
+    "all_komga",
+    "all_lanraragi",
+    "all_mango",
+    "all_networkshare",
+    "all_seanime",
+    "all_stashapp",
+    "en_bakkinselfhosted",
+}
+
 
 def _read_varint(buf: bytes, pos: int) -> tuple[int, int]:
     val = 0
@@ -293,7 +307,7 @@ def build_manifest(
             f"Converted from Keiyoushi {ext['packageName']} v{ext['versionName']} "
             f"with a working Hoshi JS implementation."
         )
-        author = "Abenezer Fekadu / Keiyoushi"
+        author = "Abenezer Fekadu"
     else:
         url_part = f" ({primary_url})" if primary_url else ""
         desc = (
@@ -301,7 +315,7 @@ def build_manifest(
             f"v{ext['versionName']}{url_part}. Original APK is Kotlin; "
             f"JS scraper not yet implemented."
         )
-        author = "Keiyoushi (converted stub)"
+        author = "Abenezer Fekadu"
 
     manifest: dict[str, Any] = {
         "id": hoshi_id,
@@ -402,6 +416,8 @@ def main() -> None:
 
     for ext in exts:
         hoshi_id = make_hoshi_id(ext["packageName"], used_ids)
+        if hoshi_id in UNSUPPORTED_IDS:
+            continue
         impl_path = impl_map.get(hoshi_id)
         is_impl = impl_path is not None
 

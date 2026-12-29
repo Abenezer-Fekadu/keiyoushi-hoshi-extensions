@@ -13,7 +13,7 @@
     "manga"
   ],
   "description": "Metadata stub converted from Keiyoushi eu.kanade.tachiyomi.extension.all.bomtoon v1.6.1 (https://www.bomtoon.com). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Keiyoushi (converted stub)",
+  "author": "Abenezer Fekadu",
   "icon": "B",
   "hosts": [
     "www.bomtoon.com",
